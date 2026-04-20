@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.npz
+*.h5
+*.mat
+generated/
+.DS_Store
+*.egg-info/
+venv/
+.venv/
